@@ -9,6 +9,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 class Polylang_Term_Slug 
 {
+	/** @var string Term name used when no slug is supplied. */
+	public $pre_term_name = '';
+
+	/** @var int|null Post being updated during bulk editing. */
+	public $post_id;
+
 	/**
 	 * Constructor - get the plugin hooked in and ready
 	 */
